@@ -1,0 +1,18 @@
+{
+  "vault": "E:/知识管家/综合知识管家",
+  "out_dir": "00-收件箱/情报",
+  "window_hours": 36,
+  "max_items": 80,
+  "use_ai": true,
+  "model": "deepseek-flash",
+  "api_base": "https://api.deepseek.com",
+  "feeds": [
+    {"name": "IT之家", "url": "https://www.ithome.com/rss/"},
+    {"name": "少数派", "url": "https://sspai.com/feed"},
+    {"name": "中新网财经", "url": "https://www.chinanews.com.cn/rss/finance.xml"},
+    {"name": "虎嗅", "url": "https://www.huxiu.com/rss/0.xml"},
+    {"name": "Hacker News", "url": "https://hnrss.org/frontpage"},
+    {"name": "博客园", "url": "https://feed.cnblogs.com/blog/sitehome/rss"}
+  ],
+  "keywords": ["LNG", "氦气", "天然气", "化工", "能源", "安全", "技改", "节能", "氢", "二氧化碳", "电耗", "冷箱", "锅炉", "压缩机", "空分", "储罐", "催化", "排放"]
+}
