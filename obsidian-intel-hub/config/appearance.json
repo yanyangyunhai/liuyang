@@ -1,0 +1,8 @@
+{
+  "nativeMenus": true,
+  "showRibbon": true,
+  "cssTheme": "Minimal",
+  "enabledCssSnippets": [
+    "intel-hub"
+  ]
+}
