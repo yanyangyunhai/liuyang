@@ -1,0 +1,38 @@
+filters:
+  and:
+    - file.inFolder("00-收件箱/情报")
+formulas: {}
+properties:
+  file.name:
+    displayName: 标题
+  note.日期:
+    displayName: 日期
+  note.摘要:
+    displayName: 摘要
+  note.来源:
+    displayName: 来源
+  note.条目数:
+    displayName: 条目数
+views:
+  - type: cards
+    name: 情报卡片
+    order:
+      - file.name
+      - note.日期
+      - note.摘要
+      - note.来源
+    sort:
+      - property: note.日期
+        direction: DESC
+    limit: 60
+  - type: table
+    name: 情报列表
+    order:
+      - file.name
+      - note.日期
+      - note.条目数
+      - note.来源
+    sort:
+      - property: note.日期
+        direction: DESC
+    limit: 200
