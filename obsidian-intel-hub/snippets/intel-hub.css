@@ -1,0 +1,64 @@
+/* ============================================================
+   intel-hub.css —— 「🧭 情报中心」工作台专用样式
+   用法：在页面 frontmatter 里写  cssclasses: [intel-hub]
+   ============================================================ */
+
+.intel-hub {
+  --ih-radius: 14px;
+  --ih-accent: var(--interactive-accent, #7c5cff);
+  --ih-soft: var(--background-secondary, #f4f4f8);
+}
+
+/* 更干净的页面：隐藏重复的内联标题与属性栏 */
+.intel-hub .inline-title { display: none; }
+.intel-hub .metadata-container { display: none; }
+.workspace-leaf:has(.intel-hub) .metadata-container { display: none !important; }
+.workspace-leaf:has(.intel-hub) .inline-title { display: none !important; }
+
+/* 主标题 */
+.intel-hub h1 {
+  font-size: 2em;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding-bottom: 0.25em;
+  border-bottom: 3px solid var(--ih-accent);
+}
+
+/* 区块标题 */
+.intel-hub h2 {
+  font-size: 1.15em;
+  font-weight: 700;
+  margin-top: 1.8em;
+  padding-left: 0.55em;
+  border-left: 5px solid var(--ih-accent);
+}
+
+/* 提示块 → 卡片 */
+.intel-hub .callout {
+  border: 0;
+  border-radius: var(--ih-radius);
+  background: var(--ih-soft);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+.intel-hub .callout .callout-title { font-weight: 700; }
+
+/* 内部链接：浅色胶囊 */
+.intel-hub .internal-link {
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 1px 5px;
+  background: rgba(124, 92, 255, 0.10);
+}
+.intel-hub .internal-link:hover { background: rgba(124, 92, 255, 0.22); }
+
+/* Bases 区块留白 */
+.intel-hub .bases-view {
+  border-radius: var(--ih-radius);
+  padding: 8px;
+  background: var(--background-primary-alt, var(--ih-soft));
+}
+
+/* 表格 */
+.intel-hub table { border-radius: 10px; overflow: hidden; }
+.intel-hub th { background: var(--ih-soft); }
+
