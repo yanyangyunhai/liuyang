@@ -1,0 +1,17 @@
+{
+  "name": "task-tree",
+  "version": "1.0.0",
+  "description": "任务树：把目标任务拆成 目标 → 任务 → 子任务 的树形结构并跟踪进度",
+  "author": { "name": "yanyangyunhai" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "任务树",
+    "shortDescription": "把复杂任务拆成树，随时看进度",
+    "longDescription": "用脚本把任务拆成多层树（目标 → 任务 → 子任务），支持添加、开始、完成、重开、查看进度，并能导出 Markdown。",
+    "developerName": "yanyangyunhai",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "brandColor": "#0EA5E9"
+  }
+}
