@@ -1,0 +1,17 @@
+{
+  "name": "vision",
+  "version": "1.0.0",
+  "description": "识图：用 DeepSeek 视觉模型看懂图片内容（截图 / 图表 / 照片 / OCR）",
+  "author": { "name": "yanyangyunhai" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "识图",
+    "shortDescription": "把图片交给视觉模型：描述、问答、OCR",
+    "longDescription": "调用支持图片输入的 deepseek-flash 模型，对本地图片或图片 URL 做内容描述、问答和文字识别。",
+    "developerName": "yanyangyunhai",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "brandColor": "#F59E0B"
+  }
+}
