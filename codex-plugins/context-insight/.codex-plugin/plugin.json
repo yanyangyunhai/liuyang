@@ -1,0 +1,17 @@
+{
+  "name": "context-insight",
+  "version": "1.0.0",
+  "description": "上下文洞察：分析本机 Codex 会话，查看 token 用量、缓存命中、工具调用与文件足迹",
+  "author": { "name": "yanyangyunhai" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "上下文洞察",
+    "shortDescription": "看每个会话的上下文用量、工具调用与文件足迹",
+    "longDescription": "读取 ~/.codex/sessions 下的会话日志，统计 token 用量、缓存命中率、上下文占用、轮次、工具调用次数与读写文件 Top。",
+    "developerName": "yanyangyunhai",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "brandColor": "#4F46E5"
+  }
+}
