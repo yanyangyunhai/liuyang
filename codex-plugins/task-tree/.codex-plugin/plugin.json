@@ -12,6 +12,7 @@
     "developerName": "yanyangyunhai",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
+    "defaultPrompt": ["用任务树拆解当前任务", "查看任务树进度"],
     "brandColor": "#0EA5E9"
   }
 }
