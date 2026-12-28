@@ -12,6 +12,7 @@
     "developerName": "yanyangyunhai",
     "category": "Productivity",
     "capabilities": ["Read"],
+    "defaultPrompt": ["识图：描述这张图片"],
     "brandColor": "#F59E0B"
   }
 }
