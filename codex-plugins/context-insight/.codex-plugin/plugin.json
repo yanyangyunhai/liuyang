@@ -12,6 +12,7 @@
     "developerName": "yanyangyunhai",
     "category": "Productivity",
     "capabilities": ["Read"],
+    "defaultPrompt": ["看看这个会话的上下文用量"],
     "brandColor": "#4F46E5"
   }
 }
