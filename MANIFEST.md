@@ -1,4 +1,4 @@
-# 技能清单（319 个）
+# 技能清单（326 个）
 
 | 技能 | 说明 | 文件数 |
 |---|---|---|
@@ -6,6 +6,7 @@
 | alarm-rationalization-tool | Alarm management skill for alarm rationalization, setpoint optimization, and ISA-18.2 compliance | 1 |
 | analyze-convergence | Interpret flash algorithm convergence metrics, identify patterns, and produce | 1 |
 | analyze-gibbs-convergence | Interpret Gibbs energy minimization convergence metrics, analyze Jacobian | 1 |
+| anti-ui-slop | Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use when designing, implementing, redesigning, critiquing, or pre-ship reviewing a web or iOS | 28 |
 | aspen-plus-simulator | Aspen Plus integration skill for steady-state process simulation, thermodynamic modeling, and equipment rating | 1 |
 | aspnet-core | Build, review, refactor, or architect ASP.NET Core web applications using current official guidance for .NET web development. Use when working on Blazor Web Apps, Razor Pages, MVC, Minimal APIs, controller-based Web APIs, SignalR, gRPC, middleware, dependency injection, configuration, authentication | 17 |
 | autoresearch | Run a bounded, source-grounded research loop, draft a cited dossier, and optionally propose a separately reviewed canonical vault merge. Use when the user wants autonomous or deep research that may access the public web. Triggers: /autoresearch, autoresearch, research this topic, deep dive into, inv | 2 |
@@ -49,6 +50,7 @@
 | design-flash-benchmark | Create a structured test matrix for comparing flash algorithm performance | 1 |
 | design-of-experiments | Generate full-factorial and two-level factorial DOE plans with randomization support and compute main-effect estimates. Use when planning a small experimental campaign with 2-5 factors and a clear single response. Don't use for response-surface methodology (RSM is outside the scope), Plackett-Burma | 3 |
 | design-reactor-benchmark | Create a structured test matrix for evaluating Gibbs energy minimization | 1 |
+| design-taste-frontend | Design, build or critique distinctive websites, landing pages, product pages, portfolios and working web dashboards. Use for new frontend work, redesigns or generic AI-looking UI. Includes brief-specific art direction, plain language and a local responsive browser check. | 3531 |
 | dimensionless-numbers | Compute classical engineering dimensionless numbers (Reynolds, Prandtl, Schmidt, Peclet, Froude, Weber, Biot, Fourier, Grashof, Rayleigh, Nusselt via Dittus-Boelter) from SI inputs, with validity-range warnings. Use when you need a dimensionless group for a correlation, regime check, or scale-up an | 3 |
 | distillation-designer | Distillation column design skill for tray/packing selection, hydraulic analysis, and column optimization | 1 |
 | distillation-shortcut-design | Estimate distillation column theoretical stages, minimum reflux, feed-stage location, and McCabe-Thiele stair-stepping for binary or pseudo-binary cuts using Fenske, Underwood, Gilliland (Molokanov form), and McCabe-Thiele methods. Use when sizing a new column, screening separation feasibility, or | 3 |
@@ -70,6 +72,7 @@
 | figma-use | **MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requ | 29 |
 | figure-discussion | PaperLab skill for figure discussion workflows in scientific writing and book production. | 1 |
 | flow-curve-analysis | Fit flow curves (viscosity vs shear rate) to physically-based rheological models and produce diagnostic plots and material-property scorecards. Also plots oscillatory measurements — frequency sweeps and amplitude sweeps (visualization only, no fitting). Use for flow curve analysis, yield stress extr | 1 |
+| frontend-design | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults. | 2 |
 | generate-publication-figures | Create matplotlib figures that meet journal submission standards: correct fonts, | 1 |
 | gh-address-comments | Help address review/issue comments on the open GitHub PR for the current branch using gh CLI; verify gh auth first and prompt the user to authenticate if not logged in. | 6 |
 | gh-fix-ci | Use when a user asks to debug or fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. Treat external providers (for example Buildkite) as out of scope and report only the | 6 |
@@ -78,6 +81,7 @@
 | hatch-pet | Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect brand cues, or visual references. Use when a user wants a lightweight-worker Codex pet workflow, a non-pixel custom pet style, a prospect o | 14 |
 | hazop-facilitator | HAZOP study facilitation skill for systematic deviation analysis and safeguard identification | 1 |
 | heat-exchanger-sizing | LMTD-based duty and area estimate for counter- or co-current heat exchangers, with optional multi-pass F-factor correction (via `ht`). Use when sizing a new exchanger or sanity-checking an existing one with known U. Don't use for rigorous Bell-Delaware shell-side analysis, rate-based two-phase boil | 3 |
+| high-end-visual-design | Classic style skill, opt-in: it runs only when called by name. A calm, polished look with soft contrast, generous whitespace and spring motion. | 2 |
 | hysys-dynamic-simulator | Aspen HYSYS integration skill for dynamic simulation, pressure-flow networks, and process dynamics | 1 |
 | journal-formatting | Apply journal-specific formatting rules to transform a manuscript from Markdown | 1 |
 | jupyter-notebook | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and run the helper script `new_notebook.py` to generate a clean starting notebook. | 12 |
@@ -279,6 +283,7 @@
 | reactive-hazards-analyzer | Reactive chemical hazards analysis skill for thermal stability, incompatibility, and runaway reaction assessment | 1 |
 | reactor-designer | Chemical reactor design skill for sizing, configuration selection, and performance optimization | 1 |
 | reactor-sizing-and-kinetics | Fit Arrhenius parameters from k(T) data and size isothermal CSTR, PFR, or batch reactors for nth-order or arbitrary user-supplied rate laws. Includes N-CSTRs-in-series and a numeric PFR integrator. Use when designing or rating a reactor or fitting laboratory rate data. Don't use for non-isothermal | 3 |
+| redesign-existing-projects | Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS. | 1 |
 | relief-system-designer | Pressure relief system design skill for PSV sizing, flare header analysis, and overpressure protection | 1 |
 | relief-valve-sizing-api520 | Preliminary pressure-relief device orifice area for gas/vapor or liquid service using API 520 Part I sizing equations. Use only for early screening of relief loads, comparing scenarios, and sanity-checking vendor sizing. Don't use for final design (which requires the authoritative API 520/521/526 t | 4 |
 | render-deploy | Deploy applications to Render by analyzing codebases, generating render.yaml Blueprints, and providing Dashboard deeplinks. Use when the user wants to deploy, host, publish, or set up their application on Render's cloud platform. | 21 |
@@ -305,10 +310,12 @@
 | time-series-process-data-analysis | Estimate the sample autocorrelation (ACF), partial autocorrelation (PACF), and run a moving-block bootstrap for autocorrelation-aware confidence intervals on selected statistics of process time series. Use when computing CIs for supported statistics from autocorrelated process data. Don't use for s | 3 |
 | transcribe | Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings. | 7 |
 | two-phase-flow | Estimate frictional pressure drop for gas-liquid two-phase pipe flow using Lockhart-Martinelli (horizontal), Beggs-Brill (inclined, all angles), or Mueller-Steinhagen-Heck (smooth quality interpolation). Use when sizing flare lines, two-phase risers, knock-out drum inlets, or boiler-tube pressure d | 3 |
+| ui-ux-pro-max | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Se | 93 |
 | uv | Confirm the `uv` Python package manager is installed and available on PATH and document the standard `uv run script.py --output ...` invocation used by every other skill in this repository. Use as a prerequisite check before invoking any other engineering skill. Don't use as a substitute for actual | 1 |
 | vercel-deploy | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this live", or "create a preview deployment". | 6 |
 | vle-flash-calculations | Run vapor-liquid flash calculations, dew/bubble point solves, and Rachford-Rice K-value flashes for hydrocarbon, sour-gas, and light-process mixtures using Caleb Bell's `thermo` package. Use when the user needs phase split, K-values, dew/bubble pressure or temperature, or liquid/vapor properties at | 4 |
 | waste-minimization-analyzer | Waste minimization analysis skill for source reduction, recycling, and treatment optimization | 1 |
+| web-design-guidelines | Review UI code for Web Interface Guidelines compliance. Use when asked to "review my UI", "check accessibility", "audit design", "review UX", or "check my site against best practices". | 2 |
 | wiki | Initialize, adopt, and route work for a separate Obsidian knowledge vault through the portable claude-obsidian core. Use for vault setup, scaffolding, workspace selection, cross-project configuration, or choosing the correct wiki sub-skill. Triggers: /wiki, set up wiki, scaffold vault, create knowle | 15 |
 | wiki-cli | Detect and use the official Obsidian command-line interface as a read-only vault transport; use for wiki-cli, Obsidian CLI, Obsidian read, Obsidian search, vault transport, which transport, transport detection, backlinks, tags, or Obsidian command line. Route general vault Q&A to wiki-query and BM25 | 1 |
 | wiki-fold | Create a bounded, extractive, structurally idempotent rollup of recent Obsidian wiki log entries, with dry-run preview by default and one optional transaction apply. Use for manual log compression without modifying child pages. Triggers: fold the log, run a fold, run wiki-fold, log rollup, roll up l | 2 |

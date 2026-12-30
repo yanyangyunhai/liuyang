@@ -19,6 +19,12 @@
       "source": { "source": "local", "path": "./.codex/plugins/vision" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
+    },
+    {
+      "name": "goal-mode",
+      "source": { "source": "local", "path": "./.codex/plugins/goal-mode" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
     }
   ]
 }

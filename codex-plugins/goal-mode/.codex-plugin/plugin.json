@@ -1,0 +1,18 @@
+{
+  "name": "goal-mode",
+  "version": "1.1.1",
+  "description": "目标模式：对标 Codex /goal 的持久化目标契约——设定可验证结束条件、按检查点持续推进、凭实测证据收尾",
+  "author": { "name": "yanyangyunhai" },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "目标模式",
+    "shortDescription": "设定目标与验收条件，持续推进到证据达标",
+    "longDescription": "把目标写成可核实的契约（成果/约束/验证方式），按 工作→检查→继续或完成 的循环分检查点推进，支持暂停、恢复、修订、凭证据完成与归档；所有输出中文。",
+    "developerName": "yanyangyunhai",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": ["用目标模式推进这个任务", "查看当前目标进度"],
+    "brandColor": "#7C3AED"
+  }
+}
