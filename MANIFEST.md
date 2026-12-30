@@ -1,4 +1,4 @@
-# 技能清单（318 个）
+# 技能清单（319 个）
 
 | 技能 | 说明 | 文件数 |
 |---|---|---|
@@ -21,6 +21,7 @@
 | cloudflare-deploy | Deploy applications and infrastructure to Cloudflare using Workers, Pages, and related platform services. Use when the user asks to deploy, host, publish, or set up a project on Cloudflare. | 312 |
 | compositional-data-analysis | Transform compositional data (mole/mass fractions, GC compositions, sulfur speciation) using log-ratio transforms (clr, alr, ilr) and sequential binary partition (SBP)-based balances so regressions, PCA, and correlations are valid on the simplex. Use when analysing GC composition trends, sulfur-spe | 3 |
 | consequence-modeler | Consequence analysis skill for dispersion modeling, fire/explosion analysis, and effect zone determination | 1 |
+| context7-mcp | Fetch current library documentation with Context7 MCP tools. | 1 |
 | control-strategy-designer | Process control strategy design skill for control structure selection, loop configuration, and regulatory control | 1 |
 | control-valve-sizing-isa75 | Size liquid or gas control valves using `fluids.control_valve` (ISA 75.01.01 / IEC 60534 sizing equations). Returns Kv (m³/hr) and US Cv. Use when selecting a control valve or checking a vendor sizing. Don't use for relief devices (use relief-valve-sizing-api520), choked-flow check valves, or speci | 3 |
 | convective-heat-transfer-correlations | Single-phase convective heat transfer coefficient correlations (Dittus-Boelter, Gnielinski, Sieder-Tate, Churchill-Chu natural convection, pool boiling via Rohsenow). Use when computing h for tube-side or shell-side flow, natural convection from a surface, or screening pool-boiling heat transfer. D | 3 |
